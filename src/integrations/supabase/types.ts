@@ -14,6 +14,34 @@ export type Database = {
   }
   public: {
     Tables: {
+      daily_question_counts: {
+        Row: {
+          created_at: string
+          id: string
+          question_date: string
+          questions_done: number
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          question_date?: string
+          questions_done?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          question_date?: string
+          questions_done?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       goals: {
         Row: {
           created_at: string

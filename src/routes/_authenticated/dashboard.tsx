@@ -24,6 +24,7 @@ import {
 } from "@/lib/jee-utils";
 import { Bar, Empty, PageHeader, Pill, Stat } from "@/components/jee/ui";
 import { ScoldBanner } from "@/components/jee/scold-banner";
+import { DailyQuestionCounter } from "@/components/jee/daily-question-counter";
 import { OWNER_NAME, quoteOfTheDay } from "@/lib/quotes";
 import { Button } from "@/components/ui/button";
 
@@ -33,6 +34,10 @@ export const Route = createFileRoute("/_authenticated/dashboard")({
     meta: [
       { title: "Dashboard · JEE Command Center" },
       { name: "description", content: "Your study mission control overview." },
+      { property: "og:title", content: "Dashboard · JEE Command Center" },
+      { property: "og:description", content: "Your study mission control overview." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });
@@ -120,6 +125,8 @@ function DashboardPage() {
         <Stat value={sk} label="Day streak" accent="gold" />
         <Stat value={`${doneTasks}/${todayTasks.length}`} label="Tasks today" accent="teal" />
       </div>
+
+      <DailyQuestionCounter />
 
       <div className="grid gap-6 lg:grid-cols-3">
         {/* Today progress */}

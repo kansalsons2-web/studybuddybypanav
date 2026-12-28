@@ -24,6 +24,7 @@ import {
 } from "lucide-react";
 
 import { jeeQueryOptions } from "@/lib/jee-hooks";
+import { dailyQuestionCountsQueryOptions } from "@/lib/daily-question-counter-hooks";
 import { syllabusQueryOptions } from "@/lib/syllabus-hooks";
 import { timetableQueryOptions } from "@/lib/timetable-hooks";
 import { supabase } from "@/integrations/supabase/client";
@@ -38,6 +39,7 @@ export const Route = createFileRoute("/_authenticated")({
   loader: ({ context }) =>
     Promise.all([
       context.queryClient.ensureQueryData(jeeQueryOptions),
+      context.queryClient.ensureQueryData(dailyQuestionCountsQueryOptions()),
       context.queryClient.ensureQueryData(syllabusQueryOptions),
       context.queryClient.ensureQueryData(timetableQueryOptions),
     ]),
