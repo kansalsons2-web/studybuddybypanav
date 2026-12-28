@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           subject: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           done?: boolean
@@ -61,6 +62,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           calculation_errors?: number
           conceptual_errors?: number
@@ -117,6 +119,7 @@ export type Database = {
           updated_at: string
           weekly_target: number
         }
+        ComputedFields: never
         Insert: {
           advanced_date?: string
           college?: string
@@ -160,6 +163,7 @@ export type Database = {
           topic_key: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           chapter?: string
           created_at?: string
@@ -202,6 +206,7 @@ export type Database = {
           task_date: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           done?: boolean
@@ -237,6 +242,7 @@ export type Database = {
           test_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -293,6 +299,7 @@ export type Database = {
           time_taken_minutes: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           chemistry?: number
           chemistry_correct?: number
@@ -355,6 +362,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completion_date?: string
           created_at?: string
@@ -394,6 +402,7 @@ export type Database = {
           subject: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day_of_week: number
@@ -432,6 +441,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           chapter_key: string
           class_level: string
@@ -478,6 +488,7 @@ export type Database = {
           user_id: string
           weakest_subject: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           daily_hours?: number
